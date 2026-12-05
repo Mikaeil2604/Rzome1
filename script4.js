@@ -50,7 +50,10 @@ contactForm.addEventListener("submit"),async function(event){
         email:
         document.getElementById("email").value,
         message:
-        document.getElementById("message").value
+        document.getElementById("message").value,
+        _subject:"پیام جدید از"+document.getElementById("name").value,
+        _replyto:
+        document.getElementById("email").value
     };
     try{
         const response=await fetch(contactForm.action , {
